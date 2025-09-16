@@ -1,0 +1,1 @@
+# practical6_AWS
